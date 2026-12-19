@@ -28,6 +28,7 @@
 <meta name="twitter:description" content="중1~고3 내신, IB·AP, Digital SAT, TOEFL iBT, 6개국어, 해외 대학 입시까지. 무료로 바로 시작하세요.">
 <meta name="twitter:image" content="https://stex-app.pages.dev/icons/icon-512.png">
 
+<link rel="icon" type="image/png" sizes="192x192" href="icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://stex-app.pages.dev/icons/icon-32.png">
 <link rel="icon" type="image/png" sizes="64x64" href="https://stex-app.pages.dev/icons/icon-64.png">
 <link rel="apple-touch-icon" href="https://stex-app.pages.dev/icons/icon-192.png">
@@ -82,7 +83,7 @@
       "featureList": [
         "2022 개정 교육과정 중1~고3 교과서 단원별 학습과 AI 문제 생성",
         "IB DP·AP 고득점 설계, Digital SAT·TOEFL iBT Full-Length 모의고사",
-        "6개국어(일본어·독일어·스페인어·프랑스어·중국어·영어) 180유닛 학습",
+        "6개국어(일본어·독일어·스페인어·프랑스어·중국어·영어) 1,800강 학습",
         "해외 500개 대학 입시 정보, 학과별 순위, GPA 계산기",
         "에세이 분석, AI 모의면접, 독서노트",
         "10,000+ 단어 IPA 단어장, 오답노트, 주간 스터디 플래너",
@@ -123,7 +124,7 @@
         {
           "@type": "Question",
           "name": "6개국어는 어떤 언어를 배우나요?",
-          "acceptedAnswer": { "@type": "Answer", "text": "일본어, 독일어, 스페인어, 프랑스어, 중국어, 영어 6개 언어예요. 언어마다 30유닛, 총 180유닛을 단어·표현 → 상황 대화 → 말하기 전환 → 퀴즈 4단계로 익혀요." }
+          "acceptedAnswer": { "@type": "Answer", "text": "일본어, 독일어, 스페인어, 프랑스어, 중국어, 영어 6개 언어예요. 언어마다 10단계 × 30강, 총 1,800강을 단어·표현 → 상황 대화 → 말하기 전환 → 퀴즈 4단계로 익혀요." }
         },
         {
           "@type": "Question",
@@ -153,7 +154,7 @@
         {
           "@type": "Question",
           "name": "Which languages can I learn?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Japanese, German, Spanish, French, Chinese, and English — six languages with 30 units each, 180 units in total." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Japanese, German, Spanish, French, Chinese, and English — six languages with 10 levels × 30 lessons each, 1,800 lessons in total." }
         }
       ]
     }
@@ -211,7 +212,7 @@ section[id]{scroll-margin-top:84px}
 .site-header.is-scrolled{border-bottom-color:var(--line);background:rgba(255,255,255,.94)}
 .header-inner{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;letter-spacing:-0.03em}
-.brand svg{width:30px;height:30px;flex:none}
+.brand img{width:30px;height:30px;flex:none}
 .brand small{font-size:.72rem;font-weight:700;color:var(--muted);letter-spacing:.02em;margin-left:-4px;padding-top:2px}
 .nav{display:flex;align-items:center;gap:28px}
 .nav a.nav-link{font-size:.94rem;font-weight:600;color:var(--ink-2);transition:color .2s ease}
@@ -254,8 +255,8 @@ section[id]{scroll-margin-top:84px}
 .hero-visual::before{content:"";position:absolute;inset:2% -4% -2% 4%;background:linear-gradient(140deg, rgba(6,182,212,.16), rgba(8,145,178,.03) 60%, transparent);border-radius:40px;z-index:-1}
 .mock{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:var(--shadow-md)}
 .mock-top{display:flex;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--line-2)}
-.mock-logo{width:28px;height:28px;border-radius:9px;background:var(--ink);display:grid;place-items:center}
-.mock-logo svg{width:16px;height:16px}
+.mock-logo{width:28px;height:28px;flex:none;display:block}
+.mock-logo img{width:100%;height:100%;display:block}
 .mock-title{font-weight:800;font-size:.95rem;letter-spacing:-0.02em}
 .mock-chip{margin-left:auto;font-size:.76rem;font-weight:700;color:#92400E;background:#FEF3C7;padding:5px 10px;border-radius:999px;white-space:nowrap}
 .mock-label{padding-top:18px;font-size:.76rem;font-weight:700;color:var(--muted);letter-spacing:.02em}
@@ -422,7 +423,7 @@ section[id]{scroll-margin-top:84px}
 <header class="site-header" id="top">
   <div class="container header-inner">
     <a class="brand" href="#top" aria-label="STEX 안내 홈">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A1320"/><path d="M17.6 5.5 8.8 17.8h5.9L13.7 26.5l9.5-13.2h-6.1l.5-7.8Z" fill="#22D3EE"/></svg>
+      <img src="icon.png" alt="" width="30" height="30">
       STEX <small>Guide</small>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
@@ -462,7 +463,7 @@ section[id]{scroll-margin-top:84px}
         <div class="float-tag float-a"><i></i>Digital SAT · Full-Length</div>
         <div class="mock">
           <div class="mock-top">
-            <span class="mock-logo"><svg viewBox="0 0 32 32"><path d="M17.6 5.5 8.8 17.8h5.9L13.7 26.5l9.5-13.2h-6.1l.5-7.8Z" fill="#22D3EE"/></svg></span>
+            <span class="mock-logo"><img src="icon.png" alt="" width="28" height="28"></span>
             <span class="mock-title">STEX · 홈</span>
             <span class="mock-chip">🔥 12일 연속</span>
           </div>
@@ -487,7 +488,7 @@ section[id]{scroll-margin-top:84px}
             <div><span>학습 일수</span><b>5일</b></div>
           </div>
         </div>
-        <div class="float-tag float-b warm"><i></i>6개국어 · 180유닛</div>
+        <div class="float-tag float-b warm"><i></i>6개국어 · 1,800강</div>
       </div>
     </div>
   </section>
@@ -498,7 +499,7 @@ section[id]{scroll-margin-top:84px}
       <div class="stats" data-reveal>
         <div class="stat"><b>500개</b><span>해외 대학 입시 정보<br>(2027학년도 요강)</span></div>
         <div class="stat"><b>10,000+</b><span>단어 · IPA 단어장</span></div>
-        <div class="stat"><b>6개국어</b><span>6개 언어 × 30유닛, 총 180유닛</span></div>
+        <div class="stat"><b>6개국어</b><span>6개 언어 × 10단계 × 30강, 총 1,800강</span></div>
         <div class="stat"><b>2022 개정</b><span>중1~고3 교과서 단원</span></div>
       </div>
     </div>
@@ -539,8 +540,8 @@ section[id]{scroll-margin-top:84px}
             <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></span>
             <span class="feature-num">03</span>
           </div>
-          <h3>6개국어 학습, 180유닛</h3>
-          <p>일본어·독일어·스페인어·프랑스어·중국어·영어를 언어마다 30유닛으로 배워요. 핵심 단어·표현에서 상황 대화, 한국어를 외국어로 바꾸는 말하기 연습, 실전 퀴즈까지 4단계로 익혀요.</p>
+          <h3>6개국어 학습, 1,800강</h3>
+          <p>일본어·독일어·스페인어·프랑스어·중국어·영어를 언어마다 10단계 × 30강으로 배워요. 핵심 단어·표현에서 상황 대화, 한국어를 외국어로 바꾸는 말하기 연습, 실전 퀴즈까지 4단계로 익혀요.</p>
           <div class="tags"><span>일본어</span><span>독일어</span><span>스페인어</span><span>프랑스어</span><span>중국어</span><span>영어</span></div>
         </article>
 
@@ -630,7 +631,7 @@ section[id]{scroll-margin-top:84px}
         </details>
         <details>
           <summary>6개국어는 어떤 언어를 배우나요?</summary>
-          <p>일본어, 독일어, 스페인어, 프랑스어, 중국어, 영어 6개 언어예요. 언어마다 30유닛, 총 180유닛을 단어·표현 → 상황 대화 → 말하기 전환 → 퀴즈 4단계로 익혀요.</p>
+          <p>일본어, 독일어, 스페인어, 프랑스어, 중국어, 영어 6개 언어예요. 언어마다 10단계 × 30강, 총 1,800강을 단어·표현 → 상황 대화 → 말하기 전환 → 퀴즈 4단계로 익혀요.</p>
         </details>
         <details>
           <summary>커뮤니티에서 공유되는 문제는 믿을 수 있나요?</summary>
@@ -673,8 +674,8 @@ section[id]{scroll-margin-top:84px}
         </article>
         <article class="en-item" data-reveal>
           <span class="en-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg></span>
-          <h3>Six languages in 180 units</h3>
-          <p>Learn Japanese, German, Spanish, French, Chinese, and English. Each language has 30 units in four steps: words &amp; expressions → chunked dialogue → say-it-in-the-target-language drills → quiz.</p>
+          <h3>Six languages in 1,800 lessons</h3>
+          <p>Learn Japanese, German, Spanish, French, Chinese, and English. Each language has 10 levels × 30 lessons in four steps: words &amp; expressions → chunked dialogue → say-it-in-the-target-language drills → quiz.</p>
         </article>
         <article class="en-item" data-reveal>
           <span class="en-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10"/><path d="M9 21V10"/><path d="M15 21V10"/><path d="M19 21V10"/><path d="M2 10 12 4l10 6z"/></svg></span>
@@ -699,7 +700,7 @@ section[id]{scroll-margin-top:84px}
         </details>
         <details>
           <summary>Which languages can I learn?</summary>
-          <p>Japanese, German, Spanish, French, Chinese, and English — six languages with 30 units each, 180 units in total.</p>
+          <p>Japanese, German, Spanish, French, Chinese, and English — six languages with 10 levels × 30 lessons each, 1,800 lessons in total.</p>
         </details>
       </div>
 
@@ -728,7 +729,7 @@ section[id]{scroll-margin-top:84px}
     <div class="footer-top">
       <div class="footer-brand">
         <a class="brand" href="#top">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#0A1320"/><path d="M17.6 5.5 8.8 17.8h5.9L13.7 26.5l9.5-13.2h-6.1l.5-7.8Z" fill="#22D3EE"/></svg>
+          <img src="icon.png" alt="" width="30" height="30">
           STEX
         </a>
         <p>STEX(스텍스) — Study &amp; Test eXpert. 중1~고3 내신, IB·AP, Digital SAT, TOEFL iBT, 6개국어, 해외 대학 입시까지 한 곳에서 무료로 공부하는 학습 웹앱.</p>

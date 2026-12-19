@@ -25,8 +25,8 @@ STEX는 중·고등학생이 **내신, IB·AP, Digital SAT, TOEFL iBT, 6개국�
 ### 2. IB·AP·Digital SAT·TOEFL iBT
 **IB DP 7점·AP 5점 고득점 설계**와 **Digital SAT·TOEFL iBT 실전 Full-Length 모의고사**를 제공합니다. 그래프 계산기, 성적 추이 차트, 해설로 약점을 확인하며 실전 감각을 익힙니다.
 
-### 3. 6개국어 학습 (180유닛)
-**일본어·독일어·스페인어·프랑스어·중국어·영어** 6개 언어를 각 30유닛, 총 180유닛으로 배웁니다.
+### 3. 6개국어 학습 (1,800강)
+**일본어·독일어·스페인어·프랑스어·중국어·영어** 6개 언어를 각 10단계 × 30강, 총 1,800강으로 배웁니다.
 `핵심 단어·표현 → 상황 대화 끊어 읽기 → 한국어를 외국어로 전환 → 실전 퀴즈` 4단계로 구성되어 있습니다.
 
 ### 4. 해외 대학 입시·에세이·면접
@@ -70,7 +70,7 @@ STEX, 스텍스, STEX 공부, 무료 내신 문제, 2022 개정 교육과정, �
 
 - **Textbook-based learning with AI question generation** — Grade 7–12 units from the 2022 revised Korean curriculum, organized by textbook publisher, with concept notes, level-differentiated questions, mock exams, and a wrong-answer notebook.
 - **IB, AP, Digital SAT & TOEFL iBT** — Aim for a 7 in IB DP or a 5 in AP, and take full-length **Digital SAT** and **TOEFL iBT** mock tests with a built-in graphing calculator, score trend charts, and explanations.
-- **Six languages in 180 units** — Learn **Japanese, German, Spanish, French, Chinese, and English**. Each language has 30 units in four steps: words & expressions → chunked dialogue → say-it-in-the-target-language drills → quiz.
+- **Six languages in 1,800 lessons** — Learn **Japanese, German, Spanish, French, Chinese, and English**. Each language has 10 levels × 30 lessons in four steps: words & expressions → chunked dialogue → say-it-in-the-target-language drills → quiz.
 - **Overseas admissions, essays & interviews** — Profiles of 500 universities abroad, rankings by major, a GPA calculator, US college essay analysis, IB rubric feedback, Korean personal-statement coaching, AI mock interviews, and a reading notebook.
 - **Plus** — a daily 5-minute challenge, a 10-minute fusion-thinking routine, weekly study planner, 10,000+ word vocabulary with IPA, study rooms and DMs with peer-reviewed shared question cards, dark/ivory themes, an Android app, and home-screen PWA support.
 
