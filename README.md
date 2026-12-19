@@ -4,7 +4,7 @@
 
 ### 👉 지금 바로 시작하기 — [https://stex-app.pages.dev](https://stex-app.pages.dev)
 
-> 공개 소개 페이지(GitHub Pages): **https://kangson1234567890-coder.github.io/Kangson/**
+> 공개 소개 페이지(GitHub Pages): **https://kangson1234567890-coder.github.io/stex-guide/**
 > English intro → [English](#english--stex-free-all-in-one-study-app-for-digital-sat-toefl-ibt-ibap--6-languages)
 
 ---
@@ -86,7 +86,7 @@ STEX, Study & Test eXpert, free all-in-one study app, free Digital SAT practice 
 
 ### Online guide page
 
-**https://kangson1234567890-coder.github.io/Kangson/**
+**https://kangson1234567890-coder.github.io/stex-guide/**
 
 ---
 
