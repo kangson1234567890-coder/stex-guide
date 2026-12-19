@@ -2,7 +2,7 @@
 
 **중1~고3 내신부터 IB·AP·Digital SAT·TOEFL iBT·6개국어·해외 대학 입시까지, 한 앱에서 무료로 공부하는 학습 웹앱**
 
-### 👉 지금 바로 시작하기 — [https://stex-app.pages.dev](https://stex-app.pages.dev)
+### 👉 지금 바로 시작하기 — [https://stex-app.pages.dev/?start=1](https://stex-app.pages.dev/?start=1)
 
 > 공개 소개 페이지(GitHub Pages): **https://kangson1234567890-coder.github.io/stex-guide/**
 > English intro → [English](#english--stex-free-all-in-one-study-app-for-digital-sat-toefl-ibt-ibap--6-languages)
@@ -64,7 +64,7 @@ STEX, 스텍스, STEX 공부, 무료 내신 문제, 2022 개정 교육과정, �
 
 **STEX (Study & Test eXpert)** is a **free all-in-one study app** that brings Korean middle & high school exam prep, IB DP and AP, **Digital SAT**, **TOEFL iBT**, six-language learning, and overseas university admissions guidance into one place. Open it in any browser — no installation required — and sign in with Google or email to sync your progress across devices.
 
-### 👉 Start free — [https://stex-app.pages.dev](https://stex-app.pages.dev)
+### 👉 Start free — [https://stex-app.pages.dev/?start=1](https://stex-app.pages.dev/?start=1)
 
 ### What you can study
 
