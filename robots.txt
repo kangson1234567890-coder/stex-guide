@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kangson1234567890-coder.github.io/stex-guide/sitemap.xml

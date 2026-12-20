@@ -38,6 +38,14 @@ STEX는 중·고등학생이 **내신, IB·AP, Digital SAT, TOEFL iBT, 6개국�
 - 주간 스터디 플래너 · 연속 학습(스트릭) · 주간 리포트
 - 스터디 커뮤니티 — 스터디 룸, 전체 광장, 친구, 1:1 DM, 문제 카드 공유와 심사(`검증됨 ✓`)
 - 다크·화이트·아이보리 테마, Android 앱, 홈 화면 추가(PWA)
+- 중1~고3·IB DP·AP **243과목 23,043강 AI 인강** — 10~90분 강의, 16:9 슬라이드·판서·TTS·퀴즈, 목차·진도율, 교재 PDF
+
+## 학습 가이드
+
+- [2022 개정 교육과정 내신·수능 가이드](https://kangson1234567890-coder.github.io/stex-guide/korean-exam-guide.html) — 교과서 단원 학습, 융합사고, 문학 40작품, 오답 4분류
+- [IB DP·AP 독학 가이드](https://kangson1234567890-coder.github.io/stex-guide/ib-ap-guide.html) — 예상 등급 관리, 2027 시험 일정, 해외 대학 입시
+- [무료 AI 인강 가이드](https://kangson1234567890-coder.github.io/stex-guide/ai-lecture-guide.html) — 243과목 23,043강, 교재 PDF, 파인만 30초 복습
+- [Digital SAT·TOEFL iBT·해외 입시 가이드](https://kangson1234567890-coder.github.io/stex-guide/sat-toefl-guide.html) — Full-Length 모의고사, GPA 계산기, 에세이 분석, 모의면접, 6개국어
 
 ## 이용 방법
 
@@ -56,7 +64,7 @@ STEX는 중·고등학생이 **내신, IB·AP, Digital SAT, TOEFL iBT, 6개국�
 
 ## 이런 검색어로 찾을 수 있어요
 
-STEX, 스텍스, STEX 공부, 무료 내신 문제, 2022 개정 교육과정, 교과서 문제, Digital SAT, TOEFL iBT, IB, AP, 6개국어 학습, 외국어 학습, 해외 대학 입시, 미국 대학 입시, 에세이 분석, 모의면접, 단어장, 오답노트, 무료 학습 앱, 중학생 공부 앱, 고등학생 공부 앱
+STEX, 스텍스, STEX 공부, 무료 내신 문제, 2022 개정 교육과정, 교과서 문제, 무료 AI 인강, AI 인강, IB DP, IB 독학, IB 예상 등급, AP 5점, Digital SAT, TOEFL iBT, 6개국어 학습, 외국어 학습, 해외 대학 입시, 미국 대학 입시, 해외 500개 대학, 에세이 분석, 모의면접, 단어장, 오답노트, 융합사고, 파인만 30초, 교재 PDF, 무료 학습 앱, 중학생 공부 앱, 고등학생 공부 앱
 
 ---
 
